@@ -13,7 +13,7 @@ abbr { border-bottom: 1px dotted #333; }
 .columns section { -webkit-column-break-inside: avoid; -moz-column-break-inside: avoid; column-break-inside: avoid; }
 
 header a { text-decoration: none; color: #555; }
-header > a { font-family: 'Scada', sans-serif; font-size: 32pt; background: transparent url(i/logo.png) 0 0 no-repeat; display: inline-block; height: 80px; line-height: 80px; padding-left: 90px; margin: 0 0 0 -60px; }
+header > a { font-family: 'Scada', sans-serif; font-size: 32pt; background: transparent url(logo.png) 0 0 no-repeat; display: inline-block; height: 80px; line-height: 80px; padding-left: 90px; margin: 0 0 0 -60px; }
 
 nav {				position: absolute; top: 40px; right: 10px; }
 nav li {			display: inline; margin-left: 1em; }

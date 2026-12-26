@@ -1,0 +1,95 @@
+@import url(https://fonts.googleapis.com/css?family=Scada:700);
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { height: 100%; background: #eee; }
+body { min-height: 100%; background: #f8f8f8; padding: 40px; width: 84%; margin: 0 auto; font-family: Helvetica, Arial, sans-serif; color: #333; position: relative; }
+li { list-style-type: none; }
+a { color: #b91e23; }
+a img { border: none; }
+hr { width: 40%; margin: 80px auto; border: 0; height: 4px; color: #b91e23; background: #b91e23; }
+abbr { border-bottom: 1px dotted #333; }
+
+.columns { -webkit-column-count: 3; -moz-column-count: 3; column-count: 3; -webkit-column-gap: 40px; -moz-column-gap: 40px; column-gap: 40px; -webkit-column-rule: 3px outset #f8f8f8; -moz-column-rule: 3px outset #f8f8f8; column-rule: 3px outset #f8f8f8; }
+.columns section { -webkit-column-break-inside: avoid; -moz-column-break-inside: avoid; column-break-inside: avoid; }
+
+header a { text-decoration: none; color: #555; }
+header > a { font-family: 'Scada', sans-serif; font-size: 32pt; background: transparent url(i/logo.png) 0 0 no-repeat; display: inline-block; height: 80px; line-height: 80px; padding-left: 90px; margin: 0 0 0 -60px; }
+
+nav {				position: absolute; top: 40px; right: 10px; }
+nav li {			display: inline; margin-left: 1em; }
+nav li:first-child { margin-left: 0; }
+nav a {				display: inline-block; padding: 0.5em 0.75em; color: #555; }
+nav a:hover,
+nav a:focus,
+nav a:active {		background-color: #b91e23; color: #eee; border-radius: 8px; }
+nav a.selected { 	border-bottom: 4px solid #b91e23; }
+
+h1, h2, p { text-align: center; }
+h1 { margin-top: 100px; }
+h2 { margin-top: 40px; }
+p { margin-bottom: 20px; line-height: 133%; }
+
+#overview { text-align: center; }
+#overview ul { display: inline-block; margin-left: 60px; }
+#overview li { display: inline; margin: 16px; }
+#overview img[alt="Smartphone"] { padding-bottom: 20px }
+#overview p { color: #888; }
+
+#apps ul { font-size: 0; margin-top: 10px; }
+#apps li { width: 25%; display: inline-block; text-align: center; font-size: 12pt; }
+#apps a { text-decoration: none; color: inherit; display: inline-block; padding: 8px; }
+#apps a:hover { background: #fcfcfc; border-radius: 8px; }
+#apps img { width: 48px; height: 48px; border-radius: 6px; }
+#apps p { margin: 0; color: #888; }
+#apps li p { margin: 0 auto; max-width: 220px;}
+
+#customers { text-align: center; }
+#customers ul { display: inline-block; }
+#customers li { display: inline; margin: 16px; }
+#customers img { height: 32px; }
+#customers p { color: #888; }
+
+#legal { text-align: center; color: #aaa; font-size: 9pt; margin-top: 100px; }
+
+section { background: #fcfcfc; padding: 30px; width: 80%; margin: 0 auto; }
+section * { text-align: left; }
+section h2 { margin-top: 0;}
+section ul { margin: -10px 0 25px 25px; }
+section li { list-style-type: disc; margin: 5px 15px; }
+
+#terms { background: #fcfcfc; }
+#terms section { width: 100%; padding: 0; }
+
+.team { width: 30%; float: left; margin: 20px 0 80px; border-radius: 8px; height: 300px; }
+.team.middle { margin-left: 5%; margin-right: 5%; }
+.team img { border-radius: 50%; width: 64px; float: left; margin: 0 20px 20px 0; }
+.team h3 { margin-bottom: 8px; }
+
+@media all and (max-width: 480px), all and (max-device-width: 480px) {
+	body { width: 100%; padding: 10px; font-size: 10pt; }
+	header { text-align: center; }
+	header > a { display: inline-block; margin: 0 0 20px 0; font-size: 24pt; padding-left: 70px; background-size: 60px 60px; height: 60px; line-height: 60px; }
+	nav { position: relative; top: auto; right: auto; }
+	nav li { margin-left: 0.5em; }
+	nav a {	padding: 0.5em; }
+	h1, h2 { margin-top: 30px;}
+	h1 { font-size: 16pt; }
+	hr { margin: 40px auto; }
+
+	.columns { -webkit-column-count: 1; -moz-column-count: 1; column-count: 1; }
+
+	#overview ul { margin-left: 10px; }
+	#overview li { margin: 0; }
+	#overview img { zoom: 40%; }
+
+	#apps li { width: 50%; font-size: 10pt; }
+
+	#customers ul { font-size: 0; }
+	#customers li { width: 50%; margin: 16px 0; display: inline-block; text-align: center; }
+
+	section { padding: 10px; width: 100%; }
+
+	.team { width: 100%; float: none; margin: 30px 0; border-radius: 8px; height: auto; }
+	.team.middle { margin-left: 0; margin-right: 0; }
+	.team img { margin-bottom: 50px; }
+}
